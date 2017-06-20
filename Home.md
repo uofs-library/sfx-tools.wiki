@@ -1,0 +1,1 @@
+SFX-Tools is a collection of Perl scripts that manipulating data exported from an Ex Libris SFX link server and convert it to various other formats, one of which is suitable for import into Innovative Interfaces' (III) ERM module.
