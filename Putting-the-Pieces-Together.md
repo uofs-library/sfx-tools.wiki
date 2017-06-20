@@ -1,0 +1,3 @@
+The entire process – exporting the SFX portfolio data, fetching that that from the SFX server, resolving journal level URLs, and converting the data to an ERM import format – was designed to be automated. The `sfx-tools.pl` script handles all of the above tasks, in the correct order, and is perfect for timed execution via `cron` (although it works just as well when run by hand from the command line).
+
+The Quick Start Guide outlines how this is done. It's as easy as unpacking the scripts end editing the config file, setup the export scripts on the SFX server, then scheduling `sfx-tools.pl` to run at whatever interval is appropriate for your institution.
